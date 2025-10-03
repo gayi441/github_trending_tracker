@@ -15,6 +15,7 @@ from src.plotting import plot_top_repos
 
 def main():
     cfg = load_config(os.path.join(PROJECT_ROOT, "config", "config.yaml"))
+    print(cfg)
     
     data_folder = os.path.join(PROJECT_ROOT, "data")
     output_folder = os.path.join(PROJECT_ROOT, cfg["output"]["folder"])
